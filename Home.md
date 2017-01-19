@@ -1,6 +1,6 @@
 Welcome to the 2016fallcadp_hw wiki!
 
-不好意思內容在期末課堂總結的page裡面!
+不好意思內容在期末課堂總結的page裡面歐!
 
 個人簡報: https://40423120.github.io/2016fallcadp_hw/#/
 
